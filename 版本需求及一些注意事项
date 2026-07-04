@@ -1,0 +1,6 @@
+#项目类型 图书网站抓取内容图书内容，进行自动登录点击自动化测试，并生成allure报告
+python + selenium + pytest + allure
+pytest	7.1.2
+python	3.10.9
+selenium 4.45.0
+allure-pytest 2.13.5
